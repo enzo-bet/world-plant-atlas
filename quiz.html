@@ -42,6 +42,8 @@
   const photo = x => x[3] && !/\.svg$/i.test(x[3]) ? `<div class="qwhere"><img src="${commons(x[3], 600)}" alt="" referrerpolicy="no-referrer"></div>` : "";
   function q() {
     $("#msg").textContent = ""; $("#nxt").hidden = true;
+    const need = { fv: ["fruit", "vegetable"], name: ["flowering", "orchid", "cactus"], med: ["medicinal"] }[mode];
+    if (!need.every(k => (P[k] || []).length)) { $("#qbox").innerHTML = "<p class='muted'>This quiz needs lists that are still being added. Try another quiz for now.</p>"; return; }
     if (mode === "fv") {
       const k = Math.random() < .5 ? "fruit" : "vegetable", x = pick((P[k] || []).slice(0, 200)); cur = { ans: k, item: [k, x], why: `In the kitchen, ${nm(x).toLowerCase()} is counted as a ${k}.` };
       $("#qbox").innerHTML = `<p class="qq">Is <b>${esc(nm(x))}</b> a fruit or a vegetable?</p>${photo(x)}<div class="qopts"><button type="button" class="qopt" data-v="fruit">🍎 Fruit</button><button type="button" class="qopt" data-v="vegetable">🥕 Vegetable</button></div>`;
