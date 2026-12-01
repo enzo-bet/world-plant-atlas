@@ -8,6 +8,7 @@ const EDU_TYPES = {
   palm: { n: "Palms", count: 178, min: 15, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
   grass: { n: "Grasses, bamboo and cereals", count: 211, min: 25, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
   fern: { n: "Ferns and mosses", count: 120, min: 15, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
+  fungus: { n: "Mushrooms and fungi", count: 998, min: 15, person: 0, f: ["Parent group", "Uses", "Edible"] },
   fruit: { n: "Fruits", count: 100, min: 15, person: 0, f: ["Made from", "Uses", "Part of"] },
   vegetable: { n: "Vegetables", count: 70, min: 15, person: 0, f: ["Made from", "Uses", "Part of"] },
   legume: { n: "Beans, peas and legumes", count: 187, min: 30, person: 0, f: ["Parent group", "Uses", "Conservation status"] },

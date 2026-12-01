@@ -129,6 +129,22 @@ window.EDU_TOP = {
 ["Buxbaumia",135187,0,"Buxbaumia viridis 060408b.jpg","Buxbaumia",25,"",0,"","genus","Buxbaumiaceae" ,"" ,""],
 ["Takakia",80293,0,"Takakia lepidozioides.jpg","Takakia",25,"",0,"","genus","Takakiaceae" ,"" ,""]
   ],
+  "fungus": [
+["Amanita muscaria",131227,0,"Amanita muscaria, Kyiv Region, Pushcha-Vodytsia Forestry.jpg","Amanita muscaria",90,"",0,"","species","Amanita" ,"" ,"poisonous mushroom|psychoactive mushroom|medicinal mushrooms"],
+["Boletus edulis",19740,0,"(Gemeine Steinpilz) Boletus edulis.jpg","Boletus edulis",89,"",0,"","species","Boletus sect. Boletus|Boletus" ,"" ,"edible mushroom|choice mushroom"],
+["Amanita phalloides",188643,0,"Amanita phalloides 1.JPG","Amanita phalloides",78,"",0,"","species","Amanita" ,"" ,"deadly mushroom|medicinal mushrooms"],
+["Cantharellus cibarius",188749,0,"Chanterelle Cantharellus cibarius.jpg","Cantharellus cibarius",76,"",0,"","species","Cantharellus" ,"" ,"edible mushroom|medicinal mushrooms|choice mushroom"],
+["Agaricus bisporus",227690,0,"ChampignonMushroom.jpg","Agaricus bisporus",70,"",0,"","species","Agaricus" ,"" ,"choice mushroom|medicinal mushrooms|edible mushroom"],
+["Pleurotus ostreatus",186451,0,"Pleurotus ostreatus JPG7.jpg","Pleurotus ostreatus",70,"",0,"","species","Pleurotus" ,"" ,"edible mushroom|medicinal mushrooms|choice mushroom"],
+["Agaricus",390456,0,"Agaricus campestris.jpg","Agaricus",68,"",0,"","genus","Agaricaceae" ,"" ,""],
+["Saccharomyces cerevisiae",719725,0,"Saccharomyces cerevisiae 100x phase-contrast microscopy2.jpg","Saccharomyces cerevisiae",68,"",0,"","species","Saccharomyces" ,"" ,""],
+["Amanita",213938,0,"Amanita muscaria (round cap).jpg","Amanita",65,"",0,"","genus","Amanitaceae" ,"" ,""],
+["Lentinula edodes",320999,0,"Shiitakegrowing.jpg","Shiitake",63,"",0,"","species","Lentinula" ,"" ,"edible mushroom|medicinal mushrooms|choice mushroom"],
+["Lactarius deliciosus",62138,0,"Lactarius deliciosus (il·lustració científica).png","Lactarius deliciosus",62,"",0,"","species","Lactarius" ,"" ,"choice mushroom|medicinal mushrooms|edible mushroom"],
+["Agaricus campestris",234529,0,"Agaricus campestris.jpg","Agaricus campestris",62,"",0,"","species","Agaricus" ,"" ,"edible mushroom|medicinal mushrooms|choice mushroom"],
+["Auricularia auricula-judae",321342,0,"Auricularia auricula-judae (xndr).jpg","Auricularia auricula-judae",57,"",0,"","species","Auricularia" ,"" ,"edible mushroom"],
+["Penicillium",843136,0,"Penicillium Pengo.jpg","Penicillium",57,"",0,"","genus","Aspergillaceae" ,"" ,""]
+  ],
   "fruit": [
 ["apple",89,0,"Honeycrisp.jpg","Apple",242,"",0,"","fruit|fruit of Maloideae|pome","Malus|Malus domestica" ,"" ,""],
 ["banana",503,0,"Banana on whitebackground.jpg","Banana",229,"",0,"","fruit|tropical fruit|berry","Musa acuminata|Musa balbisiana|Musa baHolsssd|Musa × paradisiaca|Musa|banana tree" ,"" ,""],
