@@ -28,6 +28,7 @@
     </div>
   </section>
   <div class="kstats" id="stats"></div>
+  <nav class="jump" id="jump" aria-label="Jump to a group"></nav>
   <section class="ksec"><div class="ksech"><h2>Explore by kind</h2><p class="muted">Nine areas, from wild plants to the farm and the kitchen.</p></div><div class="subjects" id="subjects"></div></section>
   <section class="ksec"><div class="ksech"><h2>Today's picks</h2><p class="muted" id="today"></p></div><div class="picks3" id="picks"></div></section>
   <section class="ksec"><div class="ksech"><h2>Interactive</h2></div>
@@ -59,7 +60,9 @@
   $("#qchips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; $("#hq").value = b.textContent; $("#hq").focus(); $("#hq").dispatchEvent(new Event("input")); });
   const GCOL = { Plants: "#ff8fc0", Trees: "#46a86b", Fungi: "#e0a96d", Food: "#ff6b6b", Herbs: "#7fe08a", Varieties: "#a477ff", Farming: "#ffcf5c", Places: "#46e0a0", People: "#6bb6ff" };
   $("#subjects").innerHTML = GROUPS.map(g => { const ks = kinds.filter(k => KINDS[k][3] === g); if (!ks.length) return "";
-    return `<div class="subj" style="--c:${GCOL[g]}"><a class="subj-h" href="#g-${g}"><span class="si">${GICON[g]}</span><b>${GNAME[g]}</b><small>${ks.reduce((s, k) => s + cnt(k), 0).toLocaleString("en")} entries</small></a><div class="subj-k">${ks.map(k => `<a href="browse.html?kind=${k}">${KINDS[k][1]} ${esc(KINDS[k][0])}</a>`).join("")}</div></div>`; }).join("");
+    const ph = ks.flatMap(k => ((window.EDU_TOP || {})[k] || []).filter(x => x[3] && !/\.svg$/i.test(x[3])).slice(0, 2)).slice(0, 3);
+    return `<div class="subj" style="--c:${GCOL[g]}"><a class="subj-pics" href="#g-${g}" aria-hidden="true" tabindex="-1">${ph.map(x => `<img src="${commons(x[3], 240)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`).join("")}</a><a class="subj-h" href="#g-${g}"><span class="si">${GICON[g]}</span><b>${GNAME[g]}</b><small>${ks.reduce((s, k) => s + cnt(k), 0).toLocaleString("en")} entries</small></a><div class="subj-k">${ks.map(k => `<a href="browse.html?kind=${k}">${KINDS[k][1]} ${esc(KINDS[k][0])}</a>`).join("")}</div></div>`; }).join("");
+  $("#jump").innerHTML = "<span>Jump to</span>" + GROUPS.filter(g => kinds.some(k => KINDS[k][3] === g)).map(g => `<a href="#g-${g}">${GICON[g]} ${g}</a>`).join("");
   const day = Math.floor(Date.now() / 864e5), T = window.EDU_TOP || {};
   const pickOf = L => L.length ? L[day % L.length] : null;
   const P = [["🌸 Plant of the day", ["flowering", "rose", "orchid", "cactus", "conifer", "palm"].flatMap(k => (T[k] || []).filter(x => x[3]).map(x => [k, x]))], ["🍎 Food of the day", ["fruit", "vegetable", "nut", "cereal", "spice", "herb"].flatMap(k => (T[k] || []).filter(x => x[3]).map(x => [k, x]))], ["⚕️ Medicinal plant of the day", (T.medicinal || []).filter(x => x[3]).map(x => ["medicinal", x])]].map(([t, L]) => [t, pickOf(L)]).filter(p => p[1]);
