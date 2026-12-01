@@ -1,6 +1,6 @@
 // Kinds of entries, how many of each are in the atlas, and the fields each can be grouped by
 const EDU_TYPES = {
-  flowering: { n: "Flowering plants", count: 417, min: 55, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
+  flowering: { n: "Flowering plants", count: 1131, min: 35, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
   rose: { n: "Roses and the rose family", count: 159, min: 25, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
   orchid: { n: "Orchids", count: 1463, min: 12, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
   cactus: { n: "Cacti", count: 505, min: 12, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
@@ -17,5 +17,14 @@ const EDU_TYPES = {
   spice: { n: "Spices", count: 81, min: 10, person: 0, f: ["Made from", "Uses", "Part of"] },
   medicinal: { n: "Medicinal plants", count: 1972, min: 15, person: 0, f: ["Parent group", "Uses", "Conservation status"] },
   grape: { n: "Grape varieties", count: 265, min: 6, person: 0, f: ["Parent variety", "Colour"] },
-  crop: { n: "Crops", count: 85, min: 15, person: 0, f: ["Made from", "Uses", "Part of"] }
+  cultivar: { n: "Apple, rose and other cultivars", count: 420, min: 4, person: 0, f: ["Species", "Bred by"] },
+  crop: { n: "Crops", count: 85, min: 15, person: 0, f: ["Made from", "Uses", "Part of"] },
+  farming: { n: "Kinds of farming", count: 126, min: 15, person: 0, f: ["Part of", "Uses"] },
+  machine: { n: "Farm machinery", count: 65, min: 8, person: 0, f: ["Inventor", "Used for"] },
+  farm: { n: "Farms, plantations and vineyards", count: 98, min: 6, person: 0, f: ["Produces", "Region"] },
+  garden: { n: "Botanical gardens and arboretums", count: 146, min: 10, person: 0, f: ["City", "Operator"] },
+  famousgarden: { n: "Famous gardens", count: 42, min: 10, person: 0, f: ["City", "Designer", "Style"] },
+  forest: { n: "Forests", count: 44, min: 15, person: 0, f: ["Region"] },
+  botanist: { n: "Botanists", count: 444, min: 25, person: 1, f: ["Known for", "Awards"] },
+  grower: { n: "Agronomists and horticulturists", count: 198, min: 12, person: 1, f: ["Known for", "Awards"] }
 };
