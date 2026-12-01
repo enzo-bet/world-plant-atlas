@@ -27,12 +27,12 @@
 ["red yeast rice",1135788,0,"Red rice wine hong zhao (cropped).JPG","Red yeast rice",16,"",0,"","rice","rice|Monascus purpureus" ,"food coloring" ,""],
 ["grist",362409,0,"","Grist",15,"",0,"","product|cereal","" ,"" ,""],
 ["bap",3848094,0,"Bap (cooked rice).jpg","Bap (rice dish)",14,"",0,"Korea","cooked grain","Oryza sativa japonica" ,"" ,"Korean cuisine"],
-["Five Grains",1191138,0,"","Five Grains",14,"",0,"","cereal","" ,"" ,""],
+["Five Grains",1191138,0,"主苗主稼主病主药五谷神众.jpg","Five Grains",14,"",0,"","cereal","" ,"" ,""],
 ["red rice",7305375,0,"Rice, red-rice, AIVANAM-like.JPG","Red rice",13,"",0,"","rice","" ,"" ,""],
 ["Oryza sativa japonica",1147035,0,"Hinohikari hulled.jpg","Japonica rice",13,"",0,"","rice","" ,"" ,""],
-["winter cereal",2365323,0,"","Winter cereal",12,"",0,"","cereal","" ,"" ,""],
-["Bhutanese red rice",11144306,0,"","Bhutanese red rice",12,"",0,"Bhutan","rice","" ,"" ,""],
+["winter cereal",2365323,0,"Winter wheat.jpg","Winter cereal",12,"",0,"","cereal","" ,"" ,""],
+["Bhutanese red rice",11144306,0,"Bhutanese-red-rice.jpg","Bhutanese red rice",12,"",0,"Bhutan","rice","" ,"" ,""],
 ["Japanese rice",17173229,0,"TawaramotoRiceField.png","Japanese rice",11,"",0,"Japan","rice","" ,"" ,""],
-["Bomba rice",5706296,0,"","Bomba rice",10,"",0,"","rice","" ,"" ,""],
+["Bomba rice",5706296,0,"Arroz bomba calasparra.jpg","Bomba rice",10,"",0,"","rice","" ,"" ,""],
 ["Carnaroli",1043890,0,"Carnaroli rice field with Gustiamo.jpg","Carnaroli",10,"",0,"","risotto rice","" ,"" ,""]
 ];

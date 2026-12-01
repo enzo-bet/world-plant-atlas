@@ -173,7 +173,7 @@
 ["Castanea sativa",22699,0,"Lajen Edelkastanie Unterbuchfelder Lajen Ried Strasse.jpg","Sweet chestnut",79,"",0,"","species","Castanea" ,"nut" ,"least concern|LC"],
 ["Salvia",157151,0,"Wiesensalbei 1.jpg","Salvia",79,"",0,"","genus","Salviinae" ,"" ,""],
 ["Tagetes",147552,0,"French marigold.jpg","Tagetes",79,"",0,"","genus","Asteraceae" ,"" ,""],
-["Salvia officinalis",1111359,0,"","Salvia officinalis",79,"",0,"","species","Salvia" ,"medicinal plant|spice" ,"least concern|LC"],
+["Salvia officinalis",1111359,0,"(MHNT) Salvia officinalis flowers.jpg","Salvia officinalis",79,"",0,"","species","Salvia" ,"medicinal plant|spice" ,"least concern|LC"],
 ["Lepidium sativum",27033,0,"Tereler.JPG","Garden cress",79,"",0,"","species","Lepidium" ,"medicinal plant" ,""],
 ["Chenopodium quinoa",139925,0,"Chenopodium quinoa0.jpg","Quinoa",78,"",0,"","species","Chenopodium" ,"" ,""],
 ["Syringa",157449,0,"Stockholm-lilac.jpg","Syringa",78,"",0,"","genus","Ligustrinae" ,"" ,""],

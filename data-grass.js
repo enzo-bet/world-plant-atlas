@@ -106,7 +106,7 @@
 ["Pooideae",4662262,0,"Pflanzen der Heimat (Tafel 67) (6099931534).jpg","Pooideae",34,"",0,"","subfamily","Poaceae|BOP clade" ,"" ,""],
 ["Alopecurus aequalis",159010,0,"AlopecurusAequalis1.JPG","Alopecurus aequalis",34,"",0,"","species","Alopecurus" ,"medicinal plant" ,"LC|least concern"],
 ["Miscanthus",131542,0,"Miscanthus sinensis ja02.jpg","Miscanthus",34,"",0,"","genus","Panicoideae|Saccharinae" ,"" ,""],
-["Macrochloa tenacissima",21531076,0,"","Macrochloa tenacissima",34,"",0,"","species","Macrochloa" ,"" ,""],
+["Macrochloa tenacissima",21531076,0,"Macrochloa tenacissima subsp. tenacissima kz18.jpg","Macrochloa tenacissima",34,"",0,"","species","Macrochloa" ,"" ,""],
 ["Deschampsia antarctica",426089,0,"Deschampsia antarctica.jpg","Deschampsia antarctica",34,"",0,"","species","Deschampsia" ,"" ,""],
 ["Avenella flexuosa",106580875,0,"Deschampsia-flexuosa-01.jpg","Avenella flexuosa",34,"",0,"","species","Avenella" ,"" ,""],
 ["Arrhenatherum",157689,0,"Starr 010721-9002 Arrhenatherum elatius.jpg","Arrhenatherum",34,"",0,"","genus","Aveninae" ,"" ,""],

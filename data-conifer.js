@@ -193,7 +193,7 @@
 ["Tetraclinis articulata",918555,0,"Tetraclinis articulata - Köhler–s Medizinal-Pflanzen-270.jpg","Tetraclinis articulata",28,"",0,"","species","Tetraclinis" ,"" ,"least concern|LC"],
 ["Pinus ayacahuite",1546541,0,"Pinus ayacahuite, San Mateo Río Hondo, Oaxaca, Mexico 1.jpg","Pinus ayacahuite",28,"",0,"","species","Pinus sect. Pseudostrobus" ,"" ,"least concern|LC"],
 ["Podocarpus totara",164276,0,"Giant lowland totara.jpg","Podocarpus totara",28,"",0,"New Zealand","species","Podocarpus sect. Podocarpus" ,"" ,"LC|least concern"],
-["Pinus amamiana",2249175,0,"","Pinus amamiana",28,"",0,"","species","Pinus" ,"" ,"endangered|EN"],
+["Pinus amamiana",2249175,0,"Pinus amamiana tree (01).jpg","Pinus amamiana",28,"",0,"","species","Pinus" ,"" ,"endangered|EN"],
 ["Picea smithiana",1548216,0,"Picea smithiana 007.jpg","Picea smithiana",28,"",0,"","species","Picea" ,"medicinal plant" ,"LC|least concern"],
 ["Widdringtonia",117681,0,"Widdringtonia whytei Mulanje Malawi.jpg","Widdringtonia",27,"",0,"","genus","Cupressaceae|Thujoideae" ,"" ,""],
 ["Abies religiosa",378592,0,"Field-pines-mountain.jpg","Abies religiosa",27,"",0,"","species","Abies" ,"" ,"LC|least concern"],
