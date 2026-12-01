@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://world-plant-atlas.vercel.app/sitemap.xml

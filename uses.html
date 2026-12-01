@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What plants are used for · World Plant Atlas</title>
+<meta name="description" content="Explore plants by what people use them for: food, medicine, spices, timber, fibre, dyes, oils, ornamental gardens and more.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="uses">
+<main>
+  <section class="hero">
+    <p class="kicker">Interactive</p>
+    <h1>What plants are <span class="grad">used for</span></h1>
+    <p class="lead">People eat plants, heal with them, build with them, dye with them and grow them for beauty. Pick a use to see the plants that have it.</p>
+  </section>
+  <div class="toolbar"><input type="search" id="uq" placeholder="Find a use or a plant…" aria-label="Find a use or a plant"></div>
+  <div class="us-cloud" id="ucloud"><p class="muted">Loading…</p></div>
+  <div class="us-warn" id="uwarn" hidden>⚕️ <b>Not medical advice.</b> Traditional uses are not proof that a plant is safe or works. Many medicinal plants are poisonous in the wrong dose. Talk to a doctor or pharmacist before using any plant as medicine.</div>
+  <p class="count" id="ucount"></p>
+  <div class="grid" id="ugrid"></div>
+  <p style="text-align:center;margin-top:18px"><button type="button" class="btn" id="umore" hidden>Show more</button></p>
+  <p class="muted" style="font-size:12.5px;margin-top:16px">Uses come from Wikidata ("has use") and are not complete: many plants have more uses than are recorded.</p>
+</main>
+<script src="data-index.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { card, esc } = MA, $ = s => document.querySelector(s);
+  const KS = ["flowering", "rose", "orchid", "cactus", "conifer", "palm", "grass", "fern", "fungus", "legume", "medicinal", "fruit", "vegetable", "herb", "spice", "cereal", "nut", "crop"].filter(k => typeof EDU_TYPES !== "undefined" && EDU_TYPES[k]);
+  let all = [], tally = {}, use = "", limit = 60;
+  const usesOf = x => MA.clean(x[11]).split("|").filter(Boolean);
+  function cloud() {
+    const q = $("#uq").value.trim().toLowerCase();
+    const L = Object.entries(tally).filter(([u]) => !q || u.toLowerCase().includes(q)).sort((a, b) => b[1] - a[1]).slice(0, 60);
+    $("#ucloud").innerHTML = L.map(([u, n]) => `<button type="button" data-u="${esc(u)}" class="${u === use ? "on" : ""}">${esc(u)}<small>${n}</small></button>`).join("") || "<p class='muted'>No use matches; the plants below match your search.</p>";
+  }
+  function grid() {
+    const q = $("#uq").value.trim().toLowerCase();
+    const L = all.filter(a => (!use || a.u.includes(use)) && (use || !q || a.x[0].toLowerCase().includes(q) || a.u.some(u => u.toLowerCase().includes(q)))).sort((a, b) => b.x[5] - a.x[5]);
+    $("#uwarn").hidden = !/medic|herbal|pharma|drug/i.test(use + " " + (use ? "" : q));
+    $("#ucount").textContent = use ? `${L.length.toLocaleString("en")} plants used as ${use}` : `${L.length.toLocaleString("en")} plants with a recorded use`;
+    const seen = new Set(); $("#ugrid").innerHTML = L.filter(a => !seen.has(a.x[1]) && seen.add(a.x[1])).slice(0, limit).map(a => card(a.k, a.x)).join("") || "<p class='muted'>Nothing matches.</p>";
+    $("#umore").hidden = L.length <= limit;
+  }
+  $("#ucloud").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; use = use === b.dataset.u ? "" : b.dataset.u; limit = 60; cloud(); grid(); });
+  $("#uq").addEventListener("input", () => { limit = 60; cloud(); grid(); });
+  $("#umore").onclick = () => { limit += 60; grid(); };
+  Promise.all(KS.map(MA.loadKind)).then(() => {
+    KS.forEach(k => (EDU[k] || []).forEach(x => { const u = usesOf(x); if (u.length) { all.push({ k, x, u }); u.forEach(v => tally[v] = (tally[v] || 0) + 1); } }));
+    cloud(); grid();
+  });
+})();
+</script>
+<script src="chat.js" data-site="World Plant Atlas" defer></script>
+<script src="atlas-links.js" data-site="plant" defer></script>
+</body>
+</html>
