@@ -1,0 +1,34 @@
+Mycena is a genus of about 500 species of fungi.
+Rarely more than a few centimeters in width, the mushrooms are characterized by a small conical or bell-shaped cap and a thin fragile stem. Most are grey or brown, but a few species have brighter colours. Most have a translucent and striate cap, which rarely has an incurved margin. The gills are attached and usually have cystidia. Some species, like M. haematopus, exude a latex when the stem is broken, and many species have a chlorine or radish-like odour. They produce a white spore print.
+The species are saprotrophic. Their edibility varies, with some members containing toxins.
+
+
+== Taxonomy ==
+Mycena is a rich genus, considered one of the most abundant genera of mushrooms within the Agaricales and with species distributed across the world.
+Alexander Smith's 1947 Mycena monograph identified 232 species; the genus is now known to include about 500 species worldwide. Maas Geesteranus divided the genus into 38 sections in 1992, providing keys to each for all the species of the Northern Hemisphere.
+Many new species have since been discovered, and four new sections have been proposed. The taxonomy is complex, as most sections are not truly homogeneous, and the keys fail for some species, especially those that satisfy some criteria for only part of their life cycle. Some sections contain only one species.
+The genus Basidopus Earle, originally described in 1909 and long treated as a synonym of Mycena, was reinstated in 2025 on the basis of phylogenetic evidence. Several species formerly placed in Mycena, including M. amicta, M. cyanorhiza, M. stylobates, M. tenerrima and M. chlorophos, were recombined into Basidopus.
+
+
+=== Selected species ===
+
+
+=== Etymology ===
+The name Mycena comes from the Ancient Greek μύκης mykes, meaning "fungus". Species in the genus Mycena (and in Hemimycena) are commonly known as bonnets.
+
+
+== Description ==
+
+Mycenas are hard to identify to species and some are distinguishable only by microscopic features such as the shape of the cystidia.
+In terms of morphology, Mycena mushrooms are notably minute in their size (anywhere from 0.5 to ~15 cm in cap-size). Pileate-stipitate in form, there can exist a wide range in both the anatomical characteristics and color of the basidiocarps—though most often basidiocarps are grey or brown. Veils and volva presence in the morphology is not observed.  The hymenium is most often either lamellate or poroid, dependent upon the species. Spores are smooth and can be amyloid or non-amyloid, also dependent upon the species. Some species also secrete a latex-like fluid when damaged at the base of the stem.
+Over 58 species are known to be bioluminescent, creating a glow known as foxfire. These species are divided among 16 lineages, leading to evolutionary uncertainty in whether the luminescence developed once and was lost among many species, or evolved in parallel by several species. One advantage of bioluminescence may lie in its potential to attract insects that can disperse the mushroom's spores.
+Bioluminescence in the genus occurs as a reaction between oxygen and luciferin molecules catalyzed by the enzyme luciferase. In recent years, mycologists have conducted research examining the development of bioluminescence within fungi, investigating the origin of the genes coding for luciferase enzymes that cause these fantastic visible traits. So far, the literature suggests 3 separate origins of bioluminescence within Agaricales, occurring within the families Omphalotaceae, Physalacriaceae, and Mycenaceae.
+
+
+== Ecology ==
+Traditionally, the group has been thought to play a purely saprotrophic role in the environment, mostly occurring on hardwoods and producing white rots—though it should be mentioned that, as of 2008, some plant pathogens had also been discovered. Additionally, it is also worth noting that, in a 2020 study, Thoen et al. challenges the traditional view that the genus has only a saprobic ecological role, suggesting instead that the ability of Mycena to form plant root interactions in vitro may indicate the capability to establish ectomycorrhizal relationships with a host.
+Recent discoveries show that Mycena can not only grow from a rotting wood, but also from a living plant root (2023) and a living frog (2024).
+
+
+== Uses ==
+Some species are edible, while others contain toxins, but the edibility of most is not known, as they are likely too small to be useful in cooking. Mycena pura and M. rosea contain the mycotoxin muscarine, but the medical significance of this is unknown.

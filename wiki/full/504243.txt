@@ -1,0 +1,45 @@
+The Mimosoideae are a traditional subfamily of trees, herbs, lianas, and shrubs in the pea family (Fabaceae) that mostly grow in tropical and subtropical climates.  They are typically characterized by having radially symmetric flowers, with petals that are twice divided (valvate) in bud and possess numerous showy, prominent stamens.
+Recent work on phylogenetic relationships has found that the Mimosoideae form a clade nested with subfamily Caesalpinioideae, and the most recent classification by The Legume Phylogeny Working Group refers to them as the Mimosoid clade within subfamily Caesalpinioideae. The group includes about 40 genera and 2,500 species.
+
+
+== Taxonomy ==
+Some classification systems, for example the Cronquist system, treat the Fabaceae in a narrow sense, raising the Mimisoideae to the rank of family as Mimosaceae. The Angiosperm Phylogeny Group treats Fabaceae in the broad sense. The Mimosoideae were historically subdivided into four tribes (Acacieae, Ingeae, Mimoseae, and Mimozygantheae). However, modern molecular phylogenetics has shown that these groupings were artificial. Several informal subgroups have been proposed, but not yet described formally as tribes. Additionally, the genus Acacia was recently segregated into five genera (Acacia sensu stricto, Acaciella, Mariosousa, Senegalia, and Vachellia).
+
+
+=== Basal Mimosoideae ===
+
+
+=== Acacia Clade (Core Mimosoideae) ===
+
+
+=== Fossils ===
+The following fossil wood morphogenera have been described:
+
+
+== Systematics ==
+Modern molecular phylogenetics suggests the following relationships:
+
+
+== Acacieae ==
+
+Acacieae (Dumort., 1829) is a wide-ranging, polyphyletic tribe of legumes in the Mimosoideae that is native to the tropics, subtropics, and warm-temperate regions. It includes five or six genera and some 1,450 species.
+
+Subdivision – 5 or 6 genera
+Acacia Mill. – type genus
+Vachellia Wight & Arn.
+Senegalia Rafinesque
+Acaciella Britton & Rose
+Mariosousa Seigler & Ebinger
+Racosperma Martius
+
+
+=== Relationships ===
+In Bentham's 1842 circumscription of the subfamily Mimosoideae, Acacieae was one of its three constituent tribes, the others being Ingeae Benth. & Hook. f. and Mimoseae Bornn. His Acacieae tribe of 1842 included many genera that were subsequently assigned to tribe Ingeae Benth. In 1875, however, Bentham narrowed his definition of Acacieae so as to include only Acacia Mill.
+The only morphological character of Acacieae used to distinguish it from the Ingeae is the presence of free stamens (as in tribe Mimoseae). In Ingeae species they are fused in the form of a tube, whereas in Acacieae only a few species have stamens which are fused at the base. Several characters of the foliage, seeds, seed pods, pollen, and stipules are shared by the two tribes. The flower morphology of Acacia s.l. has characteristics in common with the genera Leucaena, Piptadenia, and Mimosa (tribe Mimoseae) and Enterolobium and Lysiloma (tribe Ingeae).
+The tribal position of monotypic genus Faidherbia A. Chevalier is equivocal. It was included in the Acacieae by Vassal (1981) and Maslin et al. (2003), but Lewis & Rico Arce placed it in tribe Ingeae following Polhill (1994) and Luckow et al. (2003). In the latter case, tribe Acacieae may conform to genus Acacia s.l., pending the latter's relationship to other mimosoid genera. Faidherbia is troublesome as its stamens are shortly united at their base and its pollen is similar to some taxa in the Ingeae.
+
+
+=== Description ===
+They are trees, shrubs or lianas, which may be armed or unarmed. Where they have spines, these are modified stipules. In some, prickles arise from the stem's cortex and epidermis. The leaves are bipinnate or are modified to vertically oriented phyllodes. A few have cladodes rather than leaves. Extrafloral nectaries may be present on the petiole and rachis, and the pinnule tips may carry protein-lipid Beltian bodies. The leaflets are usually opposite, and are carried on short stalks or are sessile. The heartwood is typically red and hard, and the sap of various species hardens into gum.
+The inflorescences are dense pedunculate heads or spikes borne in axillary clusters, or are aggregated in terminal panicles. The tetra- or pentamerous flowers are uniformly bisexual, or male and bisexual. Sepals are connate (i.e. fused) and valvate (i.e. not overlapping). The reduced petals are valvate, or rarely absent. The flowers have numerous exserted (i.e. protruding) stamens (>2× as many as the corolla lobes), and their filaments are sometimes connate at their base (forming a short stemonozone). Male flowers of some Neotropical species have a reduced staminal tube (cf. A. albicorticata, A. hindsii, A. farnesiana, and S. picachensis). Flowers are usually yellow or cream-coloured, but may be white, red, or purple.
+The ovary is sessile or stipitate (i.e. supported by a stipe), with many ovules or ovules arranged in two rows. The ovary is attached by a filiform style to a small, capitate stigma. The legume's endocarp is attached to the exocarp, but is otherwise extremely variable, and may be dehiscent or indehiscent. Seeds are usually elliptic to oblong and flattened to varying degrees. Seeds have a hard black-brown testa (i.e. seed coat) with a pleurogram, visible as a closed or almost closed O-shaped line. Some phyllodinous species have a colourful aril or elaiosome on the seed.

@@ -1,0 +1,10 @@
+Orchideae is a tribe of orchids in the subfamily Orchidoideae. Historically, it was divided into 2 subtribes, Orchidinae and Habenariinae. The subtribe Orchidinae alone contains about 1,800 species. However, although some phylogenetic studies have established the monophyly of the subtribes, the generic boundaries are unclear, with many genera as traditionally circumscribed being paraphyletic or even polyphyletic. Species of genera such as Habenaria and Platanthera have been placed into both subtribes. A 2017 molecular phylogenetic study found that both subtribes did form clades, but did not formally recognize Habenariinae, because of missing genera and uncertainty over generic boundaries. The Asian species of Orchideae, in particular, have been subject to repeated changes of generic placement from 2012 onwards.
+As of 2017, Orchideae is divided into 6 subtribes: Brownleeinae, Pachitinae, Huttonaeinae, Orchidinae, Coryciinae, and Disinae.
+
+
+== Subtribes ==
+Once divided into the Orchidinae and Habenariinae (a nonsystematic paraphyletic splitting), the Orchideae now comprise 6 subtribes. Along with previous molecular studies, Chase et al's 2015 analysis confirmed that Diseae was a polyphyletic grouping. Consequently, the former subtribes of Diseae have been redistributed within the Orchideae (for instance, Satyrium is now classified in the Orchidinae). In his 2015 study Chase recommended further study of historically problematic genera in the former Diseae such as Huttonaea and Pachites. Further molecular analysis by Chen et al. in 2017 led to the following reorganization:
+
+
+== Genera ==
+Genera included in a 2017 molecular phylogenetic study are listed below. As noted above, some generic boundaries remain uncertain; Habenaria in particular is not monophyletic.
